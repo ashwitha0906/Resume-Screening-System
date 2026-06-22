@@ -1,4 +1,4 @@
-# AI Resume Screening System
+#  Resume Screening System
 
 A Flask-based Resume Screening System that analyzes resumes, matches skills, calculates scores, and displays dashboard analytics.
 
@@ -19,6 +19,24 @@ A Flask-based Resume Screening System that analyzes resumes, matches skills, cal
 - HTML
 - CSS
 - Bootstrap
+
+# Screenshots
+
+### Upload Home Page
+
+![Upload Page](screenshots/upload.png)
+
+### Resume Analysis
+
+![analysis Upload](screenshots/analysis.png)
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Result
+
+![Result](screenshots/result.png)
 
 ## Run Project
 
